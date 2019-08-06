@@ -2,12 +2,14 @@
 
 **注意：poc中的函数命名必须为`poc`，或者在/lib/core/setting中修改/增加支持的函数命名**
 
+**程序封装了requests模块，可以添加代理和随机ua，所以需要用到requests时请使用from lib.core.Request import request**
+
 示例:
 
 1、编写一个简单POC验证是否存在git信息泄露，这里我们验证目录下是否存在`/.git/config`。
 
 ```python
-import requests
+from lib.core.Request import request 
 def poc(target_url):
     url = 'target_url'+'/.git/config'
     try:
