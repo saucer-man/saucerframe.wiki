@@ -13,7 +13,7 @@ from lib.core.Request import request
 def poc(target_url):
     url = 'target_url'+'/.git/config'
     try:
-        r = requests.get(url)
+        r = request.get(url)
         if r.status_code == 200 and 'repository' in r.text: # 如果在git信息泄露
             return True # 也可以返回1
         else: # 不存在信息泄露
@@ -28,7 +28,7 @@ def poc(target_url):
 def poc(target_password):
     url = 'http://xxx.com/login.php?pass=' + target_password
     try:
-        r = requests.get(url)
+        r = request.get(url)
         if 'success' in r.text:
             return True  # 验证成功，屏幕结果输出为123456
             # return url   # 返回其他字符串，屏幕结果输出为"http://xxx.com/login.php?pass=123456"
