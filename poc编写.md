@@ -1,6 +1,6 @@
 框架与POC的接口调用位于/lib/controller/engine.py，POC接收目标url，返回`Retry(2)`|`True(1)`/`False(0)`，当return其他内容时，则直接输出该内容。
 
-**注意：poc中的函数命名必须为`poc`，或者在/lib/core/setting中修改/增加支持的函数命名**
+**注意：poc中的函数命名必须为`poc`**
 
 **程序封装了requests模块，可以添加代理和随机ua，所以需要用到requests时请使用from lib.core.Request import request**
 
