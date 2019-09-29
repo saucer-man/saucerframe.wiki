@@ -2,7 +2,7 @@
 
 **注意：poc中的函数命名必须为`poc`**
 
-**程序封装了requests模块，可以添加代理和随机ua，所以需要用到requests时请使用from lib.core.Request import request**
+**程序封装了requests模块，方便添加代理和随机ua，所以需要用到requests时请使用from lib.core.Request import request**
 
 示例:
 
